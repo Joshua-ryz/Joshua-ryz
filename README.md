@@ -18,7 +18,7 @@ Currently, I'm strengthening my programming foundations, exploring modern techno
 
 ## 🚀 About Me
 
-- 🎓 First-year Computer Science student at Caraga State University
+- 🎓 Second-year Computer Science student at Caraga State University
 - 💻 Learning software development and computer science fundamentals
 - ☁️ Interested in Cloud Computing, DevOps, and Software Engineering
 - 🛠️ Building projects to improve my programming skills
