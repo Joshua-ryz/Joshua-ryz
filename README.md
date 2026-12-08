@@ -51,6 +51,6 @@ Currently, I'm strengthening my programming foundations, exploring modern techno
 
 ### Github Stats
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Joshua-ryz&theme=blood-dark)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Joshua-ryz&theme=react)](https://git.io/streak-stats)
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Joshua-ryz)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Joshua-ryz&layout=donut&langs_count=6&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Joshua-ryz&layout=donut&langs_count=6&theme=light_github)
