@@ -53,4 +53,6 @@ Currently, I'm strengthening my programming foundations, exploring modern techno
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Joshua-ryz&theme=react)](https://git.io/streak-stats)
 
+### Most-Used Languages
+
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Joshua-ryz&layout=donut&langs_count=6&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Joshua-ryz&layout=donut&langs_count=6&theme=light_github)
