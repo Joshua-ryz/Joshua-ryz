@@ -1,3 +1,4 @@
+
 # Hi, I'm Joshua! 👋
 
 ### 💻 Computer Science Student | Aspiring Cloud & DevOps Engineer
@@ -12,7 +13,7 @@ Currently, I'm strengthening my programming foundations, exploring modern techno
 
 ## 🚀 About Me
 
-- 🎓 Second-year Computer Science student at Caraga State University
+- 🎓 First-year Computer Science student at Caraga State University
 - 💻 Learning software development and computer science fundamentals
 - ☁️ Interested in Cloud Computing, DevOps, and Software Engineering
 - 🛠️ Building projects to improve my programming skills
