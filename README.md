@@ -1,5 +1,5 @@
 
-# Hi, I'm Joshua! 👋
+# Hi, I'm Joshua! ☝🤓
 
 ### 💻 Computer Science Student | Aspiring Cloud & DevOps Engineer
 
